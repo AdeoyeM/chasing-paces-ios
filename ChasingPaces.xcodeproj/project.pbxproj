@@ -1,0 +1,483 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0C59125097BA0E18CAF35A45 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5A04B07DDECD0365CE5B09B /* Theme.swift */; };
+		1E2F67423DDFD6CB24C1C677 /* SplitsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07B5E8098658667D9D8408F0 /* SplitsView.swift */; };
+		2675D7F057252E41BB4CEB6B /* RaceProgress.swift in Sources */ = {isa = PBXBuildFile; fileRef = 65A2F841AF30BA824FD57604 /* RaceProgress.swift */; };
+		459FAF0E233A13F53F2B8507 /* RaceGoal.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2E5B4E42C786B747EC6375D /* RaceGoal.swift */; };
+		6623F9E1D4F4F99B19DDC2E8 /* GoalView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 725B804D4A5CB4A14D438663 /* GoalView.swift */; };
+		698FE6E3F7B31A7C9D1CFEF1 /* Tempo.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4027E7E56775D964186BC16 /* Tempo.swift */; };
+		7656C8A5B167A846322A6E29 /* ChasingPacesTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 289C9D9B2B1277B2FA6240A6 /* ChasingPacesTests.swift */; };
+		7D1E6166294FA067DDCA8360 /* RunRecorder.swift in Sources */ = {isa = PBXBuildFile; fileRef = C89DF801C70346C841843500 /* RunRecorder.swift */; };
+		8199930F323D376B1A519FC6 /* Splits.swift in Sources */ = {isa = PBXBuildFile; fileRef = F04968CE293FABD7EE2E0861 /* Splits.swift */; };
+		829DFD0D3DE0A4827D2538E2 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D9F98D5CFFCA8376A6174291 /* RootView.swift */; };
+		9711C45F93E1B056062FBF13 /* Format.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFC33A5996F6A443555CE786 /* Format.swift */; };
+		A4B677FB440DFA081195EEFC /* TempoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0E8D2D9E2458BE2B70AB32BA /* TempoView.swift */; };
+		AFA1C1CB76983B0FC0E2C40B /* GoalStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E3CC15BAA562CE6BB4FDF12 /* GoalStore.swift */; };
+		B76739EB832AC7D7B923C628 /* TrainingZones.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B6E3576668D40E4E519EC0F /* TrainingZones.swift */; };
+		B933BEA88DE216A7C747B402 /* ChasingPacesApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6AE846247253179E82DF0600 /* ChasingPacesApp.swift */; };
+		C54A9C5EE79D9C8935C9204F /* RunView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 59286E728B8A60C306F652BA /* RunView.swift */; };
+		D7692BD3490977695C02ED98 /* RunTracker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7034618B60E7BF87F10EE395 /* RunTracker.swift */; };
+		F585396EA7468DA89B09EFB1 /* GoalCalculator.swift in Sources */ = {isa = PBXBuildFile; fileRef = A73B6B3DC7479F33C3F50379 /* GoalCalculator.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		B89A10FBBB717F00E4DFFA8F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F76F437F2CA0B506FD184E5B /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 265056CE1A28A9903C6D0C64;
+			remoteInfo = ChasingPaces;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		07B5E8098658667D9D8408F0 /* SplitsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplitsView.swift; sourceTree = "<group>"; };
+		0E8D2D9E2458BE2B70AB32BA /* TempoView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TempoView.swift; sourceTree = "<group>"; };
+		289C9D9B2B1277B2FA6240A6 /* ChasingPacesTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChasingPacesTests.swift; sourceTree = "<group>"; };
+		2B6E3576668D40E4E519EC0F /* TrainingZones.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrainingZones.swift; sourceTree = "<group>"; };
+		2E3CC15BAA562CE6BB4FDF12 /* GoalStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoalStore.swift; sourceTree = "<group>"; };
+		428674039C6B06EF829A0D87 /* ChasingPaces.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = ChasingPaces.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		59286E728B8A60C306F652BA /* RunView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RunView.swift; sourceTree = "<group>"; };
+		65A2F841AF30BA824FD57604 /* RaceProgress.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RaceProgress.swift; sourceTree = "<group>"; };
+		6AE846247253179E82DF0600 /* ChasingPacesApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChasingPacesApp.swift; sourceTree = "<group>"; };
+		7034618B60E7BF87F10EE395 /* RunTracker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RunTracker.swift; sourceTree = "<group>"; };
+		725B804D4A5CB4A14D438663 /* GoalView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoalView.swift; sourceTree = "<group>"; };
+		8E114DEADD1D450420F0AF40 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		A73B6B3DC7479F33C3F50379 /* GoalCalculator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoalCalculator.swift; sourceTree = "<group>"; };
+		BFC33A5996F6A443555CE786 /* Format.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Format.swift; sourceTree = "<group>"; };
+		C4027E7E56775D964186BC16 /* Tempo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tempo.swift; sourceTree = "<group>"; };
+		C89DF801C70346C841843500 /* RunRecorder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RunRecorder.swift; sourceTree = "<group>"; };
+		D9F98D5CFFCA8376A6174291 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		E2E5B4E42C786B747EC6375D /* RaceGoal.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RaceGoal.swift; sourceTree = "<group>"; };
+		E5A04B07DDECD0365CE5B09B /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		F04968CE293FABD7EE2E0861 /* Splits.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Splits.swift; sourceTree = "<group>"; };
+		FF6EAB0F8E84B6E602575543 /* ChasingPacesTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = ChasingPacesTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		083924DDB7D31AE5F2CC3DB2 = {
+			isa = PBXGroup;
+			children = (
+				BD2AFD877343C26305C8FD8D /* ChasingPaces */,
+				21A4F2C6CAD23B2B842A4C8D /* ChasingPacesTests */,
+				9243222498BEB6A91D6380EC /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		21A4F2C6CAD23B2B842A4C8D /* ChasingPacesTests */ = {
+			isa = PBXGroup;
+			children = (
+				289C9D9B2B1277B2FA6240A6 /* ChasingPacesTests.swift */,
+			);
+			path = ChasingPacesTests;
+			sourceTree = "<group>";
+		};
+		32A9A26A26B7771C53771664 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				C89DF801C70346C841843500 /* RunRecorder.swift */,
+				7034618B60E7BF87F10EE395 /* RunTracker.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		52912D3DD70900E9E89AD61B /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				725B804D4A5CB4A14D438663 /* GoalView.swift */,
+				D9F98D5CFFCA8376A6174291 /* RootView.swift */,
+				59286E728B8A60C306F652BA /* RunView.swift */,
+				07B5E8098658667D9D8408F0 /* SplitsView.swift */,
+				0E8D2D9E2458BE2B70AB32BA /* TempoView.swift */,
+				E5A04B07DDECD0365CE5B09B /* Theme.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		57A3459C8BCF12A9F8C5DBAD /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				2E3CC15BAA562CE6BB4FDF12 /* GoalStore.swift */,
+				E2E5B4E42C786B747EC6375D /* RaceGoal.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		84181A4C9005B2508F2B37C3 /* Logic */ = {
+			isa = PBXGroup;
+			children = (
+				BFC33A5996F6A443555CE786 /* Format.swift */,
+				A73B6B3DC7479F33C3F50379 /* GoalCalculator.swift */,
+				65A2F841AF30BA824FD57604 /* RaceProgress.swift */,
+				F04968CE293FABD7EE2E0861 /* Splits.swift */,
+				C4027E7E56775D964186BC16 /* Tempo.swift */,
+				2B6E3576668D40E4E519EC0F /* TrainingZones.swift */,
+			);
+			path = Logic;
+			sourceTree = "<group>";
+		};
+		9243222498BEB6A91D6380EC /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				428674039C6B06EF829A0D87 /* ChasingPaces.app */,
+				FF6EAB0F8E84B6E602575543 /* ChasingPacesTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		BD2AFD877343C26305C8FD8D /* ChasingPaces */ = {
+			isa = PBXGroup;
+			children = (
+				6AE846247253179E82DF0600 /* ChasingPacesApp.swift */,
+				8E114DEADD1D450420F0AF40 /* Info.plist */,
+				84181A4C9005B2508F2B37C3 /* Logic */,
+				57A3459C8BCF12A9F8C5DBAD /* Models */,
+				32A9A26A26B7771C53771664 /* Services */,
+				52912D3DD70900E9E89AD61B /* Views */,
+			);
+			path = ChasingPaces;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		265056CE1A28A9903C6D0C64 /* ChasingPaces */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FEB001B8DC7AB870068FF380 /* Build configuration list for PBXNativeTarget "ChasingPaces" */;
+			buildPhases = (
+				D3973154EDD1572B182DB09B /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ChasingPaces;
+			packageProductDependencies = (
+			);
+			productName = ChasingPaces;
+			productReference = 428674039C6B06EF829A0D87 /* ChasingPaces.app */;
+			productType = "com.apple.product-type.application";
+		};
+		720B8BDFB88C5F9F6C28215D /* ChasingPacesTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 00761B84FADA7B7EDC0777BE /* Build configuration list for PBXNativeTarget "ChasingPacesTests" */;
+			buildPhases = (
+				A4A0045B4D3E3B4307463459 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				8D263C7A776B4FDCDB6BBC05 /* PBXTargetDependency */,
+			);
+			name = ChasingPacesTests;
+			packageProductDependencies = (
+			);
+			productName = ChasingPacesTests;
+			productReference = FF6EAB0F8E84B6E602575543 /* ChasingPacesTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		F76F437F2CA0B506FD184E5B /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+				};
+			};
+			buildConfigurationList = 91607F4F28550A3C8E6326A2 /* Build configuration list for PBXProject "ChasingPaces" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 083924DDB7D31AE5F2CC3DB2;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 9243222498BEB6A91D6380EC /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				265056CE1A28A9903C6D0C64 /* ChasingPaces */,
+				720B8BDFB88C5F9F6C28215D /* ChasingPacesTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A4A0045B4D3E3B4307463459 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7656C8A5B167A846322A6E29 /* ChasingPacesTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D3973154EDD1572B182DB09B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B933BEA88DE216A7C747B402 /* ChasingPacesApp.swift in Sources */,
+				9711C45F93E1B056062FBF13 /* Format.swift in Sources */,
+				F585396EA7468DA89B09EFB1 /* GoalCalculator.swift in Sources */,
+				AFA1C1CB76983B0FC0E2C40B /* GoalStore.swift in Sources */,
+				6623F9E1D4F4F99B19DDC2E8 /* GoalView.swift in Sources */,
+				459FAF0E233A13F53F2B8507 /* RaceGoal.swift in Sources */,
+				2675D7F057252E41BB4CEB6B /* RaceProgress.swift in Sources */,
+				829DFD0D3DE0A4827D2538E2 /* RootView.swift in Sources */,
+				7D1E6166294FA067DDCA8360 /* RunRecorder.swift in Sources */,
+				D7692BD3490977695C02ED98 /* RunTracker.swift in Sources */,
+				C54A9C5EE79D9C8935C9204F /* RunView.swift in Sources */,
+				8199930F323D376B1A519FC6 /* Splits.swift in Sources */,
+				1E2F67423DDFD6CB24C1C677 /* SplitsView.swift in Sources */,
+				698FE6E3F7B31A7C9D1CFEF1 /* Tempo.swift in Sources */,
+				A4B677FB440DFA081195EEFC /* TempoView.swift in Sources */,
+				0C59125097BA0E18CAF35A45 /* Theme.swift in Sources */,
+				B76739EB832AC7D7B923C628 /* TrainingZones.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		8D263C7A776B4FDCDB6BBC05 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 265056CE1A28A9903C6D0C64 /* ChasingPaces */;
+			targetProxy = B89A10FBBB717F00E4DFFA8F /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		7196F1A6C4F620920DD7F89B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.mistyadeoye.ChasingPacesTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ChasingPaces.app/ChasingPaces";
+			};
+			name = Debug;
+		};
+		8EC4821685B6CAEFADDFC0A0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		9B8D5B4D5544821D8E790C5E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = ChasingPaces/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.mistyadeoye.chasingpaces;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		C3A6F981E4F6CAE7906EE92A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.mistyadeoye.ChasingPacesTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ChasingPaces.app/ChasingPaces";
+			};
+			name = Release;
+		};
+		F618300F404423F685E08DCF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		FEA388E3A07C1AEB0AF79CCB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = ChasingPaces/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.mistyadeoye.chasingpaces;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		00761B84FADA7B7EDC0777BE /* Build configuration list for PBXNativeTarget "ChasingPacesTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7196F1A6C4F620920DD7F89B /* Debug */,
+				C3A6F981E4F6CAE7906EE92A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		91607F4F28550A3C8E6326A2 /* Build configuration list for PBXProject "ChasingPaces" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8EC4821685B6CAEFADDFC0A0 /* Debug */,
+				F618300F404423F685E08DCF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		FEB001B8DC7AB870068FF380 /* Build configuration list for PBXNativeTarget "ChasingPaces" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9B8D5B4D5544821D8E790C5E /* Debug */,
+				FEA388E3A07C1AEB0AF79CCB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = F76F437F2CA0B506FD184E5B /* Project object */;
+}
