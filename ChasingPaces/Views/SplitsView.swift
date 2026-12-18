@@ -8,20 +8,27 @@ struct SplitsView: View {
     var body: some View {
         Group {
             if let goal = store.goal {
-                table(for: goal, unit: chosenUnit ?? goal.unit)
+                SplitsTable(goal: goal, unit: chosenUnit ?? goal.unit, chosenUnit: $chosenUnit)
             } else {
                 NeedsGoalCard()
             }
         }
-        .page(title: "Split Times")
+        .page(tint: Theme.ice)
     }
+}
 
-    private func table(for goal: RaceGoal, unit: DistanceUnit) -> some View {
+private struct SplitsTable: View {
+    let goal: RaceGoal
+    let unit: DistanceUnit
+    @Binding var chosenUnit: DistanceUnit?
+
+    var body: some View {
         let splits = SplitCalculator.splits(for: goal, unit: unit)
-        return VStack(alignment: .leading, spacing: 16) {
+        VStack(alignment: .leading, spacing: 16) {
             VStack(alignment: .leading, spacing: 6) {
-                Text("\(Format.distance(goal.distance)) \(goal.unit.short) in \(Format.duration(Double(goal.goalSeconds)))")
-                    .font(.title3.weight(.semibold))
+                Wordmark(text: "SPLIT TIMES")
+                HeroTitle(plain: "\(Format.distance(goal.distance)) \(goal.unit.short) in",
+                          accent: Format.duration(Double(goal.goalSeconds)), size: 30)
                 Text("Even pace of \(Format.pace(goal.paceSeconds(per: unit))) /\(unit.short). Check your watch against the elapsed time at each marker.")
                     .font(.subheadline)
                     .foregroundStyle(Theme.muted)
@@ -45,19 +52,37 @@ struct SplitsView: View {
                 .padding(.bottom, 8)
 
                 ForEach(splits) { split in
-                    Divider().overlay(Theme.border)
-                    GridRow {
-                        Text("\(split.number)").foregroundStyle(Theme.muted)
-                        Text("\(Format.distance(split.distance)) \(unit.short)")
-                        Text(Format.duration(split.splitSeconds))
-                        Text(Format.duration(split.cumulativeSeconds)).fontWeight(.semibold)
-                    }
-                    .monospacedDigit()
-                    .padding(.vertical, 10)
+                    SplitRow(split: split, unit: unit, share: split.cumulativeSeconds / Double(goal.goalSeconds))
                 }
             }
             .frame(maxWidth: .infinity)
         }
         .card()
+    }
+}
+
+private struct SplitRow: View {
+    let split: Split
+    let unit: DistanceUnit
+    /// How far through the race this split ends, 0...1.
+    let share: Double
+
+    var body: some View {
+        GridRow {
+            Text("\(split.number)").foregroundStyle(Theme.muted)
+            Text("\(Format.distance(split.distance)) \(unit.short)")
+            Text(Format.duration(split.splitSeconds))
+            Text(Format.duration(split.cumulativeSeconds)).fontWeight(.semibold)
+        }
+        .monospacedDigit()
+        .padding(.vertical, 10)
+
+        Capsule()
+            .fill(Theme.border)
+            .frame(height: 2)
+            .overlay(alignment: .leading) {
+                Capsule().fill(Theme.accent).scaleEffect(x: share, anchor: .leading)
+            }
+            .gridCellColumns(4)
     }
 }

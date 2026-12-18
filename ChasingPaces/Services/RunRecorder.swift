@@ -1,7 +1,5 @@
 import CoreLocation
 
-/// Turns a stream of GPS fixes into distance covered, discarding fixes that
-/// are too inaccurate or imply an impossible jump.
 struct RunRecorder {
     static let maxAccuracyMeters = 30.0
     static let maxSpeedMetersPerSecond = 12.0

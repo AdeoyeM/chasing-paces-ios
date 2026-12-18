@@ -2,7 +2,6 @@ import Foundation
 
 enum GoalValidation: Equatable {
     case valid(RaceGoal)
-    /// The goal is usable but unusual; the message asks the runner to confirm.
     case needsConfirmation(RaceGoal, String)
     case invalid(String)
 }

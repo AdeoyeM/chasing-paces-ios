@@ -8,10 +8,8 @@ enum DistanceUnit: String, Codable, CaseIterable, Identifiable {
 
     var meters: Double { self == .km ? 1000 : 1609.34 }
 
-    /// Label for pickers ("km" / "miles").
     var label: String { self == .km ? "km" : "miles" }
 
-    /// Suffix for paces and distances ("km" / "mi").
     var short: String { self == .km ? "km" : "mi" }
 }
 

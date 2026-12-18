@@ -1,13 +1,11 @@
 import Foundation
 
-/// Where a run in progress stands against the race goal.
 struct RaceProgress: Equatable {
     enum Status { case ahead, onTrack, behind, outOfReach, finished }
 
     let status: Status
     /// Average pace so far, in seconds per the goal's unit.
     let averagePace: Double
-    /// Finish time if the average pace so far is held to the end.
     let projectedFinish: Double
     /// Time in hand against the goal schedule at this distance; negative when behind.
     let secondsAhead: Double

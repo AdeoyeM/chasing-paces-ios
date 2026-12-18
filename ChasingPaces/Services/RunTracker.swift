@@ -2,7 +2,6 @@ import CoreLocation
 import Observation
 import UIKit
 
-/// Records a live run with GPS, including while the screen is locked.
 @Observable
 final class RunTracker: NSObject, CLLocationManagerDelegate {
     enum State { case idle, running, paused, finished }
@@ -11,6 +10,7 @@ final class RunTracker: NSObject, CLLocationManagerDelegate {
     private(set) var distanceMeters: Double = 0
     /// Pace over the last 30 seconds, in seconds per km.
     private(set) var recentPacePerKm: Double?
+    private(set) var startedAt: Date?
     var locationDenied = false
 
     @ObservationIgnored private let manager = CLLocationManager()
@@ -80,7 +80,8 @@ final class RunTracker: NSObject, CLLocationManagerDelegate {
         distanceMeters = 0
         recentPacePerKm = nil
         bankedElapsed = 0
-        segmentStart = Date()
+        startedAt = Date()
+        segmentStart = startedAt
         manager.allowsBackgroundLocationUpdates = true
         manager.showsBackgroundLocationIndicator = true
         manager.startUpdatingLocation()

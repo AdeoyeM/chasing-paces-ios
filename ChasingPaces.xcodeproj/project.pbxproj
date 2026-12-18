@@ -7,24 +7,37 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		0BE96436CC0C45B26A0238CB /* APIClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = BEEFF8FC7A3C590A1EDBAA08 /* APIClient.swift */; };
 		0C59125097BA0E18CAF35A45 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5A04B07DDECD0365CE5B09B /* Theme.swift */; };
 		1E2F67423DDFD6CB24C1C677 /* SplitsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07B5E8098658667D9D8408F0 /* SplitsView.swift */; };
 		2675D7F057252E41BB4CEB6B /* RaceProgress.swift in Sources */ = {isa = PBXBuildFile; fileRef = 65A2F841AF30BA824FD57604 /* RaceProgress.swift */; };
+		2BFE30E8226116C8C48546AE /* AccountTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4D2BFBAAA9679B8CDC97047 /* AccountTests.swift */; };
 		459FAF0E233A13F53F2B8507 /* RaceGoal.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2E5B4E42C786B747EC6375D /* RaceGoal.swift */; };
+		540E3C8C3235FB2FB2D630F9 /* RunHistoryStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D80DF37DA3DFE491E44B23D /* RunHistoryStore.swift */; };
+		5CAF8CB25B2E4829C7ED9093 /* TokenStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A408C046C4B35E696AF54773 /* TokenStore.swift */; };
 		6623F9E1D4F4F99B19DDC2E8 /* GoalView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 725B804D4A5CB4A14D438663 /* GoalView.swift */; };
 		698FE6E3F7B31A7C9D1CFEF1 /* Tempo.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4027E7E56775D964186BC16 /* Tempo.swift */; };
+		761F80CBB739031B5A33BD15 /* GhostRunner.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C0B967A3FE2BA69C8FF0A18 /* GhostRunner.swift */; };
 		7656C8A5B167A846322A6E29 /* ChasingPacesTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 289C9D9B2B1277B2FA6240A6 /* ChasingPacesTests.swift */; };
 		7D1E6166294FA067DDCA8360 /* RunRecorder.swift in Sources */ = {isa = PBXBuildFile; fileRef = C89DF801C70346C841843500 /* RunRecorder.swift */; };
 		8199930F323D376B1A519FC6 /* Splits.swift in Sources */ = {isa = PBXBuildFile; fileRef = F04968CE293FABD7EE2E0861 /* Splits.swift */; };
 		829DFD0D3DE0A4827D2538E2 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D9F98D5CFFCA8376A6174291 /* RootView.swift */; };
+		89917D4DD16462C90D38E920 /* AuroraBackground.swift in Sources */ = {isa = PBXBuildFile; fileRef = A6D90768ED4678282E0A7510 /* AuroraBackground.swift */; };
+		8AB7740F34BDDC6B25FFB111 /* APIModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFB3FE283D12115615CC7A7D /* APIModels.swift */; };
 		9711C45F93E1B056062FBF13 /* Format.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFC33A5996F6A443555CE786 /* Format.swift */; };
+		98E83EE3B7ACCBAD4D9E593D /* MotionTuning.swift in Sources */ = {isa = PBXBuildFile; fileRef = 553C8B72C5CFD22CF878BE10 /* MotionTuning.swift */; };
 		A4B677FB440DFA081195EEFC /* TempoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0E8D2D9E2458BE2B70AB32BA /* TempoView.swift */; };
+		AA2D579CF939BEA0D95DB406 /* PulseRings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A8B56EC89CC76C08FB0E9C5 /* PulseRings.swift */; };
 		AFA1C1CB76983B0FC0E2C40B /* GoalStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E3CC15BAA562CE6BB4FDF12 /* GoalStore.swift */; };
 		B76739EB832AC7D7B923C628 /* TrainingZones.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B6E3576668D40E4E519EC0F /* TrainingZones.swift */; };
 		B933BEA88DE216A7C747B402 /* ChasingPacesApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6AE846247253179E82DF0600 /* ChasingPacesApp.swift */; };
+		B9E4B26EB4951627BE8AB733 /* AccountView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 44F0E18173769D7BAB07E070 /* AccountView.swift */; };
+		BCAFAB93C10625127BBB8EBF /* AccountStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85EF24945A596B45A8C5F280 /* AccountStore.swift */; };
 		C54A9C5EE79D9C8935C9204F /* RunView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 59286E728B8A60C306F652BA /* RunView.swift */; };
 		D7692BD3490977695C02ED98 /* RunTracker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7034618B60E7BF87F10EE395 /* RunTracker.swift */; };
+		E75EB15CBCA45270CCBBD016 /* TrackOrbit.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A349F547EB9221B19B56C75 /* TrackOrbit.swift */; };
 		F585396EA7468DA89B09EFB1 /* GoalCalculator.swift in Sources */ = {isa = PBXBuildFile; fileRef = A73B6B3DC7479F33C3F50379 /* GoalCalculator.swift */; };
+		F7584C02AE7EBB40A6E99DF1 /* CloudSync.swift in Sources */ = {isa = PBXBuildFile; fileRef = 10ECD153DA460E8F3269F7C8 /* CloudSync.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -40,20 +53,33 @@
 /* Begin PBXFileReference section */
 		07B5E8098658667D9D8408F0 /* SplitsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplitsView.swift; sourceTree = "<group>"; };
 		0E8D2D9E2458BE2B70AB32BA /* TempoView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TempoView.swift; sourceTree = "<group>"; };
+		10ECD153DA460E8F3269F7C8 /* CloudSync.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CloudSync.swift; sourceTree = "<group>"; };
+		1A8B56EC89CC76C08FB0E9C5 /* PulseRings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PulseRings.swift; sourceTree = "<group>"; };
+		1C0B967A3FE2BA69C8FF0A18 /* GhostRunner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GhostRunner.swift; sourceTree = "<group>"; };
 		289C9D9B2B1277B2FA6240A6 /* ChasingPacesTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChasingPacesTests.swift; sourceTree = "<group>"; };
 		2B6E3576668D40E4E519EC0F /* TrainingZones.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrainingZones.swift; sourceTree = "<group>"; };
 		2E3CC15BAA562CE6BB4FDF12 /* GoalStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoalStore.swift; sourceTree = "<group>"; };
+		3D80DF37DA3DFE491E44B23D /* RunHistoryStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RunHistoryStore.swift; sourceTree = "<group>"; };
 		428674039C6B06EF829A0D87 /* ChasingPaces.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = ChasingPaces.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		44F0E18173769D7BAB07E070 /* AccountView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccountView.swift; sourceTree = "<group>"; };
+		553C8B72C5CFD22CF878BE10 /* MotionTuning.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MotionTuning.swift; sourceTree = "<group>"; };
 		59286E728B8A60C306F652BA /* RunView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RunView.swift; sourceTree = "<group>"; };
 		65A2F841AF30BA824FD57604 /* RaceProgress.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RaceProgress.swift; sourceTree = "<group>"; };
 		6AE846247253179E82DF0600 /* ChasingPacesApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChasingPacesApp.swift; sourceTree = "<group>"; };
 		7034618B60E7BF87F10EE395 /* RunTracker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RunTracker.swift; sourceTree = "<group>"; };
 		725B804D4A5CB4A14D438663 /* GoalView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoalView.swift; sourceTree = "<group>"; };
+		85EF24945A596B45A8C5F280 /* AccountStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccountStore.swift; sourceTree = "<group>"; };
+		8A349F547EB9221B19B56C75 /* TrackOrbit.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrackOrbit.swift; sourceTree = "<group>"; };
 		8E114DEADD1D450420F0AF40 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		A408C046C4B35E696AF54773 /* TokenStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TokenStore.swift; sourceTree = "<group>"; };
+		A6D90768ED4678282E0A7510 /* AuroraBackground.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuroraBackground.swift; sourceTree = "<group>"; };
 		A73B6B3DC7479F33C3F50379 /* GoalCalculator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoalCalculator.swift; sourceTree = "<group>"; };
+		BEEFF8FC7A3C590A1EDBAA08 /* APIClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIClient.swift; sourceTree = "<group>"; };
+		BFB3FE283D12115615CC7A7D /* APIModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIModels.swift; sourceTree = "<group>"; };
 		BFC33A5996F6A443555CE786 /* Format.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Format.swift; sourceTree = "<group>"; };
 		C4027E7E56775D964186BC16 /* Tempo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tempo.swift; sourceTree = "<group>"; };
 		C89DF801C70346C841843500 /* RunRecorder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RunRecorder.swift; sourceTree = "<group>"; };
+		D4D2BFBAAA9679B8CDC97047 /* AccountTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccountTests.swift; sourceTree = "<group>"; };
 		D9F98D5CFFCA8376A6174291 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
 		E2E5B4E42C786B747EC6375D /* RaceGoal.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RaceGoal.swift; sourceTree = "<group>"; };
 		E5A04B07DDECD0365CE5B09B /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
@@ -74,6 +100,7 @@
 		21A4F2C6CAD23B2B842A4C8D /* ChasingPacesTests */ = {
 			isa = PBXGroup;
 			children = (
+				D4D2BFBAAA9679B8CDC97047 /* AccountTests.swift */,
 				289C9D9B2B1277B2FA6240A6 /* ChasingPacesTests.swift */,
 			);
 			path = ChasingPacesTests;
@@ -82,8 +109,10 @@
 		32A9A26A26B7771C53771664 /* Services */ = {
 			isa = PBXGroup;
 			children = (
+				10ECD153DA460E8F3269F7C8 /* CloudSync.swift */,
 				C89DF801C70346C841843500 /* RunRecorder.swift */,
 				7034618B60E7BF87F10EE395 /* RunTracker.swift */,
+				A408C046C4B35E696AF54773 /* TokenStore.swift */,
 			);
 			path = Services;
 			sourceTree = "<group>";
@@ -91,12 +120,14 @@
 		52912D3DD70900E9E89AD61B /* Views */ = {
 			isa = PBXGroup;
 			children = (
+				44F0E18173769D7BAB07E070 /* AccountView.swift */,
 				725B804D4A5CB4A14D438663 /* GoalView.swift */,
 				D9F98D5CFFCA8376A6174291 /* RootView.swift */,
 				59286E728B8A60C306F652BA /* RunView.swift */,
 				07B5E8098658667D9D8408F0 /* SplitsView.swift */,
 				0E8D2D9E2458BE2B70AB32BA /* TempoView.swift */,
 				E5A04B07DDECD0365CE5B09B /* Theme.swift */,
+				92DEC81D4DAE0391B77A7701 /* Motion */,
 			);
 			path = Views;
 			sourceTree = "<group>";
@@ -104,8 +135,10 @@
 		57A3459C8BCF12A9F8C5DBAD /* Models */ = {
 			isa = PBXGroup;
 			children = (
+				85EF24945A596B45A8C5F280 /* AccountStore.swift */,
 				2E3CC15BAA562CE6BB4FDF12 /* GoalStore.swift */,
 				E2E5B4E42C786B747EC6375D /* RaceGoal.swift */,
+				3D80DF37DA3DFE491E44B23D /* RunHistoryStore.swift */,
 			);
 			path = Models;
 			sourceTree = "<group>";
@@ -123,6 +156,15 @@
 			path = Logic;
 			sourceTree = "<group>";
 		};
+		8F38A844230E74CE02BD3E38 /* API */ = {
+			isa = PBXGroup;
+			children = (
+				BEEFF8FC7A3C590A1EDBAA08 /* APIClient.swift */,
+				BFB3FE283D12115615CC7A7D /* APIModels.swift */,
+			);
+			path = API;
+			sourceTree = "<group>";
+		};
 		9243222498BEB6A91D6380EC /* Products */ = {
 			isa = PBXGroup;
 			children = (
@@ -132,11 +174,24 @@
 			name = Products;
 			sourceTree = "<group>";
 		};
+		92DEC81D4DAE0391B77A7701 /* Motion */ = {
+			isa = PBXGroup;
+			children = (
+				A6D90768ED4678282E0A7510 /* AuroraBackground.swift */,
+				1C0B967A3FE2BA69C8FF0A18 /* GhostRunner.swift */,
+				553C8B72C5CFD22CF878BE10 /* MotionTuning.swift */,
+				1A8B56EC89CC76C08FB0E9C5 /* PulseRings.swift */,
+				8A349F547EB9221B19B56C75 /* TrackOrbit.swift */,
+			);
+			path = Motion;
+			sourceTree = "<group>";
+		};
 		BD2AFD877343C26305C8FD8D /* ChasingPaces */ = {
 			isa = PBXGroup;
 			children = (
 				6AE846247253179E82DF0600 /* ChasingPacesApp.swift */,
 				8E114DEADD1D450420F0AF40 /* Info.plist */,
+				8F38A844230E74CE02BD3E38 /* API */,
 				84181A4C9005B2508F2B37C3 /* Logic */,
 				57A3459C8BCF12A9F8C5DBAD /* Models */,
 				32A9A26A26B7771C53771664 /* Services */,
@@ -219,6 +274,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				2BFE30E8226116C8C48546AE /* AccountTests.swift in Sources */,
 				7656C8A5B167A846322A6E29 /* ChasingPacesTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -227,14 +283,24 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				0BE96436CC0C45B26A0238CB /* APIClient.swift in Sources */,
+				8AB7740F34BDDC6B25FFB111 /* APIModels.swift in Sources */,
+				BCAFAB93C10625127BBB8EBF /* AccountStore.swift in Sources */,
+				B9E4B26EB4951627BE8AB733 /* AccountView.swift in Sources */,
+				89917D4DD16462C90D38E920 /* AuroraBackground.swift in Sources */,
 				B933BEA88DE216A7C747B402 /* ChasingPacesApp.swift in Sources */,
+				F7584C02AE7EBB40A6E99DF1 /* CloudSync.swift in Sources */,
 				9711C45F93E1B056062FBF13 /* Format.swift in Sources */,
+				761F80CBB739031B5A33BD15 /* GhostRunner.swift in Sources */,
 				F585396EA7468DA89B09EFB1 /* GoalCalculator.swift in Sources */,
 				AFA1C1CB76983B0FC0E2C40B /* GoalStore.swift in Sources */,
 				6623F9E1D4F4F99B19DDC2E8 /* GoalView.swift in Sources */,
+				98E83EE3B7ACCBAD4D9E593D /* MotionTuning.swift in Sources */,
+				AA2D579CF939BEA0D95DB406 /* PulseRings.swift in Sources */,
 				459FAF0E233A13F53F2B8507 /* RaceGoal.swift in Sources */,
 				2675D7F057252E41BB4CEB6B /* RaceProgress.swift in Sources */,
 				829DFD0D3DE0A4827D2538E2 /* RootView.swift in Sources */,
+				540E3C8C3235FB2FB2D630F9 /* RunHistoryStore.swift in Sources */,
 				7D1E6166294FA067DDCA8360 /* RunRecorder.swift in Sources */,
 				D7692BD3490977695C02ED98 /* RunTracker.swift in Sources */,
 				C54A9C5EE79D9C8935C9204F /* RunView.swift in Sources */,
@@ -243,6 +309,8 @@
 				698FE6E3F7B31A7C9D1CFEF1 /* Tempo.swift in Sources */,
 				A4B677FB440DFA081195EEFC /* TempoView.swift in Sources */,
 				0C59125097BA0E18CAF35A45 /* Theme.swift in Sources */,
+				5CAF8CB25B2E4829C7ED9093 /* TokenStore.swift in Sources */,
+				E75EB15CBCA45270CCBBD016 /* TrackOrbit.swift in Sources */,
 				B76739EB832AC7D7B923C628 /* TrainingZones.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -327,7 +395,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
 				MARKETING_VERSION = 1.0;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
@@ -343,6 +411,7 @@
 		9B8D5B4D5544821D8E790C5E /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
+				API_BASE_URL = "http://localhost:3000";
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				INFOPLIST_FILE = ChasingPaces/Info.plist;
@@ -419,7 +488,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
 				MARKETING_VERSION = 1.0;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
@@ -434,6 +503,7 @@
 		FEA388E3A07C1AEB0AF79CCB /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
+				API_BASE_URL = "https://chasing-paces.vercel.app";
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				INFOPLIST_FILE = ChasingPaces/Info.plist;
