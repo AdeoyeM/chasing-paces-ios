@@ -1,12 +1,10 @@
 import Foundation
 
 struct TempoSuggestion: Equatable {
-    /// Music tempo matching one beat per step.
     let bpm: Int
 
     var range: ClosedRange<Int> { (bpm - 3)...(bpm + 3) }
 
-    /// Songs at half the tempo also line up, with one beat every other step.
     var halfTime: Int { bpm / 2 }
 }
 

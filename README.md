@@ -1,6 +1,6 @@
 # Chasing Paces for iOS
 
-Native SwiftUI version of [Chasing Paces](https://github.com/AdeoyeM/chasing-paces): set a race goal, get training paces, and track a live run against that goal.
+Native SwiftUI version of [Chasing Paces](https://github.com/AdeoyeM/chasing-paces): set a race goal, get training paces and playlists at your tempo, and track a live run against that goal.
 
 ## Features
 
@@ -8,13 +8,16 @@ Native SwiftUI version of [Chasing Paces](https://github.com/AdeoyeM/chasing-pac
 |---|---|
 | **Goal** | Enter a distance (km or miles) and goal time. Shows target pace and Easy, Tempo and Interval training zones. The goal is saved on the device. |
 | **Splits** | Even-pace split table for the race, per km or per mile, with the elapsed time to expect at each marker. |
-| **BPM** | Music tempo that matches step cadence at race pace and at each training zone. |
-| **Run** | Records a run with GPS, including with the screen locked, and reports whether you are ahead, on track or behind, your projected finish, and the pace needed for the remaining distance. |
+| **BPM** | Music tempo that matches step cadence at race pace and at each training zone, with playlists at that tempo from Spotify or Apple Music. |
+| **Run** | Records a run with GPS, including with the screen locked, and reports whether you are ahead, on track or behind, your projected finish, and the pace needed for the remaining distance. Lists past runs. |
+| **You** | Optional account: saves your goal and run history to the server, sets your music service, and links Strava to import recorded runs. |
+
+The calculator, splits, tempo and run tracking all work without an account. Playlists and Strava need one.
 
 ## Requirements
 
 - Xcode 27.3 (the version it was built and tested with; older versions are untested)
-- iOS 17 or later
+- iOS 18 or later
 - [XcodeGen](https://github.com/yonaskolb/XcodeGen): `brew install xcodegen`
 
 ## Getting started
@@ -27,6 +30,15 @@ open ChasingPaces.xcodeproj
 Pick an iPhone simulator and press Run (⌘R).
 
 The Xcode project is generated from `project.yml`. After adding, moving or deleting source files, run `xcodegen generate` again. Change build settings, the bundle identifier and Info.plist keys in `project.yml`, not in Xcode.
+
+### The server
+
+Accounts, playlists and Strava use the server in the [web repo](https://github.com/AdeoyeM/chasing-paces) ([API reference](https://github.com/AdeoyeM/chasing-paces/blob/main/docs/API.md)). The address is set per build configuration by `API_BASE_URL` in `project.yml`:
+
+| Build | Server |
+|---|---|
+| Debug | `http://localhost:3000`: run `npm run dev` in the web repo. Works in the simulator; a phone cannot reach your Mac's `localhost`. |
+| Release | `https://chasing-paces.vercel.app` |
 
 ### Running on your own iPhone
 
@@ -44,17 +56,31 @@ xcodebuild test -project ChasingPaces.xcodeproj -scheme ChasingPaces \
   -destination 'platform=iOS Simulator,name=iPhone 17'
 ```
 
-Or press ⌘U in Xcode. The unit tests cover goal validation, pace maths, training zones, splits, tempo suggestions, on-track evaluation, GPS distance filtering and goal persistence. The SwiftUI screens and the Core Location wiring in `RunTracker` are not covered by automated tests.
+Or press ⌘U in Xcode. The unit tests cover goal validation, pace maths, training zones, splits, tempo suggestions, on-track evaluation, GPS distance filtering, goal persistence, the API client, sign-in, and syncing of the goal and run history. Network tests use canned responses, so they need no server.
+
+One end-to-end test runs against a real server and is skipped unless you name one:
+
+```sh
+TEST_RUNNER_LIVE_API_URL=http://localhost:3000 xcodebuild test -project ChasingPaces.xcodeproj \
+  -scheme ChasingPaces -destination 'platform=iOS Simulator,name=iPhone 17'
+```
+
+The SwiftUI screens, the Core Location wiring in `RunTracker` and the Strava sign-in sheet are not covered by automated tests.
 
 ## Project layout
 
 ```
 project.yml                 XcodeGen project definition
 ChasingPaces/
-  ChasingPacesApp.swift     App entry point; creates GoalStore and RunTracker
+  ChasingPacesApp.swift     App entry point; creates the stores and services
+  API/
+    APIClient.swift         JSON requests to the server, with the session token
+    APIModels.swift         User, Playlist, RunRecord and the response shapes
   Models/
     RaceGoal.swift          Goal, distance unit, race presets
     GoalStore.swift         Observable goal, persisted to UserDefaults
+    AccountStore.swift      Signed-in user: sign in, register, profile, sign out
+    RunHistoryStore.swift   Past runs, saved on the device and synced when signed in
   Logic/                    Pure calculations, no UI or system frameworks
     GoalCalculator.swift    Input validation and unit conversion
     TrainingZones.swift     Easy / Tempo / Interval pace ranges
@@ -65,9 +91,33 @@ ChasingPaces/
   Services/
     RunRecorder.swift       GPS fixes to distance, with noise filtering
     RunTracker.swift        Core Location session: start, pause, resume, finish
+    CloudSync.swift         Keeps goal and runs in step with the account; Strava linking
+    TokenStore.swift        Session token in the Keychain
   Views/                    One file per tab, plus shared styling in Theme.swift
+    Motion/                 Animated graphics (see below)
 ChasingPacesTests/          XCTest unit tests
 ```
+
+## Motion graphics
+
+Every animation is drawn in code with SwiftUI; there are no image or video assets.
+
+| View | Where | What it shows |
+|---|---|---|
+| `AuroraBackground` | Behind every tab | Drifting fog, tinted per tab |
+| `GhostRunner`, `SpeedLines` | Goal | A runner with red and blue motion trails. Faster goal paces give longer trails. |
+| `PulseRings`, `BeatBars` | BPM | Rings and bars that pulse at exactly the suggested tempo |
+| `TrackOrbit` | Run | A tilted track where one lap is the whole race. The white marker runs your goal pace and the coloured one is you, so the gap between them is how far ahead or behind you are. |
+
+All of them hold still when the **Reduce Motion** accessibility setting is on.
+
+## Accounts and sync
+
+- The session token is stored in the Keychain; the goal in `UserDefaults`; run history in a JSON file in Application Support.
+- On sign-in, the account's goal replaces the one on the device. If the account has none, the device's goal is uploaded.
+- Runs are saved on the device first and uploaded when signed in and online. Each run carries its own ID, so a retried upload is never duplicated.
+- Signing out removes runs that are saved to the account from the device and keeps any not yet uploaded.
+- Strava is linked through a system sign-in sheet (`ASWebAuthenticationSession`); the server returns to the app at `chasingpaces://strava`.
 
 ## How the numbers are calculated
 
@@ -99,4 +149,4 @@ No verdict is given for the first 100 m, where GPS distance is too noisy.
 
 ## Permissions
 
-The app asks for location access **While Using the App**. The `location` background mode keeps a run recording when the phone is locked; iOS shows its location indicator while this is happening. Location data stays on the device.
+The app asks for location access **While Using the App**. The `location` background mode keeps a run recording when the phone is locked; iOS shows its location indicator while this is happening. Location is used only to measure distance. Routes are not stored or uploaded; a saved run records its start time, distance and duration.

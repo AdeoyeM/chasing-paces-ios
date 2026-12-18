@@ -5,14 +5,60 @@ struct GoalView: View {
 
     var body: some View {
         VStack(spacing: 20) {
+            GoalHero(goal: store.goal)
             CalculatorCard()
             if let goal = store.goal {
                 ZonesCard(goal: goal)
-            } else {
-                NeedsGoalCard()
             }
         }
-        .page(title: "Chasing Paces")
+        .page()
+    }
+}
+
+private struct GoalHero: View {
+    let goal: RaceGoal?
+
+    private var intensity: Double {
+        goal.map { MotionTuning.trailIntensity(pacePerKm: $0.paceSeconds(per: .km)) } ?? 0.35
+    }
+
+    var body: some View {
+        ZStack(alignment: .bottomLeading) {
+            SpeedLines(speed: intensity, color: Theme.ice)
+            GhostRunner(intensity: intensity, size: 170)
+                .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .trailing)
+                .padding(.trailing, 28)
+                .padding(.bottom, 30)
+            VStack(alignment: .leading, spacing: 4) {
+                if let goal {
+                    Wordmark(text: "TARGET PACE")
+                    HStack(alignment: .firstTextBaseline, spacing: 6) {
+                        Text(Format.pace(goal.targetPace))
+                            .font(.system(size: 60, weight: .regular, design: .serif))
+                            .monospacedDigit()
+                            .contentTransition(.numericText())
+                        Text("/\(goal.unit.short)")
+                            .font(.system(size: 22, design: .serif)).italic()
+                            .foregroundStyle(Theme.muted)
+                    }
+                    Text("\(Format.distance(goal.distance)) \(goal.unit.short) in \(Format.duration(Double(goal.goalSeconds)))")
+                        .font(.subheadline)
+                        .foregroundStyle(Theme.muted)
+                } else {
+                    HeroTitle(plain: "Chasing", accent: "Paces")
+                    Text("Train smarter, run faster")
+                        .font(.subheadline)
+                        .foregroundStyle(Theme.muted)
+                }
+            }
+            .padding(20)
+        }
+        .frame(height: 260)
+        .frame(maxWidth: .infinity)
+        .background(.ultraThinMaterial.opacity(0.5), in: RoundedRectangle(cornerRadius: 32, style: .continuous))
+        .clipShape(RoundedRectangle(cornerRadius: 32, style: .continuous))
+        .overlay(RoundedRectangle(cornerRadius: 32, style: .continuous).stroke(Theme.border))
+        .animation(.smooth, value: goal)
     }
 }
 
@@ -36,8 +82,8 @@ struct CalculatorCard: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 20) {
             HStack(spacing: 12) {
-                IconBadge(symbol: "function")
-                Text("Goal Calculator").font(.title3.weight(.semibold))
+                IconBadge(symbol: "target")
+                HeroTitle(plain: "Your", accent: "goal", size: 26)
             }
             DistanceSection(distance: $distance, unit: $unit, keyboardShown: $keyboardShown)
             TimeSection(hours: $hours, minutes: $minutes, seconds: $seconds, keyboardShown: $keyboardShown)
@@ -128,7 +174,6 @@ private struct DistanceSection: View {
         }
     }
 
-    /// Converts the typed distance along with the unit.
     private var unitBinding: Binding<DistanceUnit> {
         Binding(get: { unit }, set: { newUnit in
             distance = GoalCalculator.convert(distance, from: unit, to: newUnit)
@@ -154,8 +199,8 @@ private struct PresetButton: View {
                 .frame(maxWidth: .infinity)
                 .padding(.vertical, 10)
                 .background(selected ? AnyShapeStyle(Theme.accent) : AnyShapeStyle(Theme.field),
-                            in: RoundedRectangle(cornerRadius: 8))
-                .overlay(RoundedRectangle(cornerRadius: 8).stroke(selected ? .clear : Theme.border))
+                            in: Capsule())
+                .overlay(Capsule().stroke(selected ? .clear : Theme.border))
         }
     }
 }
@@ -203,33 +248,16 @@ private struct CalculatorActions: View {
 
     var body: some View {
         HStack(spacing: 8) {
-            Button(action: calculate) {
-                Text("Calculate")
-                    .fontWeight(.semibold)
-                    .foregroundStyle(.white)
-                    .frame(maxWidth: .infinity)
-                    .padding(.vertical, 14)
-                    .background(Theme.accent, in: RoundedRectangle(cornerRadius: 12))
-            }
+            GlowButton(title: "Calculate", action: calculate)
             Button(action: reset) {
                 Image(systemName: "arrow.counterclockwise")
                     .foregroundStyle(Theme.muted)
-                    .padding(14)
-                    .background(Theme.field, in: RoundedRectangle(cornerRadius: 12))
-                    .overlay(RoundedRectangle(cornerRadius: 12).stroke(Color.white.opacity(0.2)))
+                    .padding(16)
+                    .background(Theme.field, in: Circle())
+                    .overlay(Circle().stroke(Theme.border))
             }
             .accessibilityLabel("Reset form")
         }
-    }
-}
-
-private struct InputField: ViewModifier {
-    func body(content: Content) -> some View {
-        content
-            .padding(.horizontal, 14)
-            .padding(.vertical, 12)
-            .background(Theme.field, in: RoundedRectangle(cornerRadius: 12))
-            .overlay(RoundedRectangle(cornerRadius: 12).stroke(Color.white.opacity(0.2)))
     }
 }
 
@@ -239,7 +267,7 @@ struct ZonesCard: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 16) {
             VStack(alignment: .leading, spacing: 8) {
-                Text("Training Pace Zones").font(.title3.weight(.semibold))
+                HeroTitle(plain: "Training", accent: "zones", size: 26)
                 (Text("Target Pace: ").foregroundStyle(Theme.muted)
                  + Text(Format.pace(goal.targetPace)).fontWeight(.semibold)
                  + Text(" /\(goal.unit.short)").foregroundStyle(Theme.muted))
@@ -280,8 +308,8 @@ private struct ZoneRow: View {
         }
         .padding(14)
         .frame(maxWidth: .infinity, alignment: .leading)
-        .background(zone.kind.color.opacity(0.1), in: RoundedRectangle(cornerRadius: 12))
-        .overlay(RoundedRectangle(cornerRadius: 12).stroke(zone.kind.color.opacity(0.3)))
+        .background(zone.kind.color.opacity(0.12), in: RoundedRectangle(cornerRadius: 18, style: .continuous))
+        .overlay(RoundedRectangle(cornerRadius: 18, style: .continuous).stroke(zone.kind.color.opacity(0.35)))
     }
 }
 
@@ -296,7 +324,7 @@ extension TrainingZone.Kind {
 
     var color: Color {
         switch self {
-        case .easy: .green
+        case .easy: Theme.ice
         case .tempo: .orange
         case .interval: Theme.red
         }
@@ -304,7 +332,7 @@ extension TrainingZone.Kind {
 
     var gradient: LinearGradient {
         switch self {
-        case .easy: LinearGradient(colors: [.green, .mint], startPoint: .topLeading, endPoint: .bottomTrailing)
+        case .easy: LinearGradient(colors: [Theme.ice, Theme.fog], startPoint: .topLeading, endPoint: .bottomTrailing)
         case .tempo: LinearGradient(colors: [.orange, .yellow], startPoint: .topLeading, endPoint: .bottomTrailing)
         case .interval: Theme.accent
         }

@@ -2,7 +2,6 @@ import Foundation
 
 struct Split: Identifiable, Equatable {
     let number: Int
-    /// Cumulative distance at the end of this split, in the table's unit.
     let distance: Double
     let splitSeconds: Double
     let cumulativeSeconds: Double
@@ -11,8 +10,6 @@ struct Split: Identifiable, Equatable {
 }
 
 enum SplitCalculator {
-    /// Even-pace splits for the goal, one per whole km or mile plus a final
-    /// partial split for whatever distance is left.
     static func splits(for goal: RaceGoal, unit: DistanceUnit) -> [Split] {
         let total = goal.distanceMeters / unit.meters
         let pace = goal.paceSeconds(per: unit)

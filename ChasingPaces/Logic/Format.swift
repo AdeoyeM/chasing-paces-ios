@@ -8,7 +8,6 @@ enum Format {
         return "\(whole / 60):" + twoDigits(whole % 60)
     }
 
-    /// Duration as h:mm:ss, or m:ss when under an hour.
     static func duration(_ totalSeconds: Double) -> String {
         guard totalSeconds.isFinite else { return "--:--" }
         let whole = Int(abs(totalSeconds).rounded())
@@ -16,7 +15,6 @@ enum Format {
         return h > 0 ? "\(h):\(twoDigits(m)):\(twoDigits(s))" : "\(m):\(twoDigits(s))"
     }
 
-    /// Distance with up to two decimals and no trailing zeros.
     static func distance(_ value: Double) -> String {
         var text = String(format: "%.2f", value)
         while text.hasSuffix("0") { text.removeLast() }
